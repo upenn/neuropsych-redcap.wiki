@@ -1,7 +1,7 @@
 MyCap is a mobile app installed on participant devices for survey data collection, administration of tasks, and messaging.
 
 ### Installing the Application
- 
+
 Apple App Store download:
 https://apps.apple.com/us/app/mycap/id6448734173
 
