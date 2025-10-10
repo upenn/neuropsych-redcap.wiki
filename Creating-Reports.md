@@ -1,6 +1,6 @@
 Creating a report in REDCap involves using its **Reporting Tool** to design and customize reports based on your project data. Here are the steps:
 
-### Steps to Create a Report in REDCap:
+### Steps to Create a Report in REDCap
 1. **Navigate to the Reports Section:**
    - Log in to your REDCap project.
    - Click on the **"Reports & Stats"** link in the left-hand menu.
@@ -38,7 +38,7 @@ Creating a report in REDCap involves using its **Reporting Tool** to design and 
    - Access the report anytime from the "Reports & Stats" page.
    - Share the report results with team members by exporting the data (e.g., CSV, Excel, PDF).
 
-### Additional Notes:
+### Additional Notes
 - **Custom Calculations:** Use calculated fields in your report if your project has them.
 - **Permissions:** Ensure you have the necessary permissions to create and view reports. If you don’t, contact your REDCap administrator.
 - **Dynamic Reports:** Reports update automatically when project data changes, ensuring real-time access to updated information.
