@@ -1,3 +1,24 @@
+## Development vs Production Status
+
+There are two types of development status:
+
+1. A REDCap technical designation of a project being in "Development" or "Production" status.
+2. The BIT designation of a project being in development or ready for collection.
+
+### REDCap Development vs Production Mode
+
+REDCap indicates whether a project is in "Development" or "Production" in the upper-left under "Project Home and Design". Data should never be collected if the project is in "Development".
+
+When a project is in Development, REDCap allows instant editing to any fields, instruments, or events and any data entered will not be protected from potentially destructive changes. For example, if you delete a field in Development mode any data that existed in that field will now be deleted.
+
+When a project is moved to Production mode any changes to fields or instruments are done in Draft Mode and not on the live version of the project. This protects the data and allows you to see the effect your changes will have in the Online Designer (e.g. deleted fields that contain data, changing the existing coding).
+
+Because we generally develop new projects using existing collection instruments we develop in Production mode. This is done to protect the existing instruments and track changes. It also minimizes inadvertent changes – it is very easy to accidentally rearrange instruments or move fields.
+
+### BIT Development vs Collection Status
+
+BIT "development" vs "collection" status is separate from the REDCap technical distinction. Any project we consider in development is tagged with `#devel` in the project name. Since we generally develop projects in the REDCap "Production" mode this is the development status that needs to be cleared before collecting data. When the BIT team is satisfied all development and testing is complete we will update the `#devel` tag to `#collection` or appropriate designation (e.g. `#consents` for consent projects).
+
 ## Testing the Project
 
 ### Self-testing
