@@ -66,3 +66,6 @@ Same as above, your test record(s) should look the same as a participant who ful
 ### Testing The Data
 
 Once you have a full set of test data check the data to make sure it appears as expected. Important to go over with your investigator at this stage to make sure the collected data will usable. Check for coding issues, expected variables are entered, etc.
+
+## Before Using For Collection
+
