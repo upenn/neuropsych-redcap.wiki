@@ -5,6 +5,8 @@ There are two types of development status:
 1. A REDCap technical designation of a project being in "Development" or "Production" status.
 2. The BIT designation of a project being in development or ready for collection.
 
+**Data should not be collected if a project is in either development status.**
+
 ### REDCap Development vs Production Mode
 
 REDCap indicates whether a project is in "Development" or "Production" in the upper-left under "Project Home and Design". Data should never be collected if the project is in "Development".
