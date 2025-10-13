@@ -21,6 +21,15 @@ Because we generally develop new projects using existing collection instruments 
 
 BIT "development" vs "collection" status is separate from the REDCap technical distinction. Any project we consider in development is tagged with `#devel` in the project name. Since we generally develop projects in the REDCap "Production" mode this is the development status that needs to be cleared before collecting data. When the BIT team is satisfied all development and testing is complete we will update the `#devel` tag to `#collection` or appropriate designation (e.g. `#consents` for consent projects).
 
+## Building the Project
+
+template
+
+scales tracker
+
+new scales
+
+
 ## Testing the Project
 
 ### Self-testing
