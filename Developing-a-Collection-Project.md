@@ -25,10 +25,25 @@ BIT "development" vs "collection" status is separate from the REDCap technical d
 
 template
 
-scales tracker
+### Adding Clinical Scales
 
-new scales
+#### Using Existing Scales
 
+Many scales have already been programmed and are available to use. To use existing scales please reference the Neuropsych Self-report Questionnaires and Neuropsych Interview Scales and create a list with the "Neuropsych Scale Name".
+
+If a scale does not have a Neuropsych Scale Name it may be in use but is not integrated and ready to use. For those scales, list the "Scale Full Name" and the "Scale Protocols".
+
+#### Programming New Scales
+
+For new scales that are not already available we need three things:
+
+1. PDF of the source scale
+2. DOI of the paper
+3. NDAR link
+
+#### Licensing
+
+For scales that require licensing the agreements must be in place _before_ using an existing scale or programming a new scale.
 
 ## Testing the Project
 
