@@ -45,6 +45,11 @@ For new scales that are not already available we need three things:
 
 For scales that require licensing the agreements must be in place _before_ using an existing scale or programming a new scale.
 
+
+### Schedule of Administration
+
+You will need to build a schedule that details which instruments are collected at which events. For "flat" collection with only one timepoint or event this will still need to be created to show the order of administration.
+
 ## Testing the Project
 
 ### Self-testing
