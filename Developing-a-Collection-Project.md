@@ -41,6 +41,8 @@ For new scales that are not already available we need three things:
 2. DOI of the paper
 3. NDAR link
 
+TK example sheet
+
 #### Licensing
 
 For scales that require licensing the agreements must be in place _before_ using an existing scale or programming a new scale.
@@ -49,6 +51,8 @@ For scales that require licensing the agreements must be in place _before_ using
 ### Schedule of Administration
 
 You will need to build a schedule that details which instruments are collected at which events. For "flat" collection with only one timepoint or event this will still need to be created to show the order of administration.
+
+TK example schedule sheet
 
 ## Testing the Project
 
