@@ -22,6 +22,8 @@ When logged into REDCap click "My Profile" in the upper-right corner.
 
 In the "Login-related options" section click "Set up Google/Microsoft authenticator two-step login" under "Login-related options".
 
+It will display the instructions for 
+
 <img width="350" alt="REDCap_2FA_duo_add" src="https://user-images.githubusercontent.com/51673125/169879722-49256fe9-5bcf-49bf-a7aa-d973ca5ca0d4.jpg">
 
 In the Duo Mobile or Microsoft Authenticator app, press the "+" sign in the upper-right corner.
