@@ -38,7 +38,7 @@ Creating a report in REDCap involves using its **Reporting Tool** to design and 
    - Access the report anytime from the "Reports & Stats" page.
    - Share the report results with team members by exporting the data (e.g., CSV, Excel, PDF).
 
-### Extended Reports for Projects with Multiple Events
+### Combining Rows for Projects with Multiple Events
 
 For projects with multiple events or repeated instances you can used extended reports to collapse the events and instances into a single row using the Row-Per-Record Reshaping option.
 
