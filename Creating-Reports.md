@@ -38,6 +38,16 @@ Creating a report in REDCap involves using its **Reporting Tool** to design and 
    - Access the report anytime from the "Reports & Stats" page.
    - Share the report results with team members by exporting the data (e.g., CSV, Excel, PDF).
 
+### Extended Reports for Projects with Multiple Events
+
+For projects with multiple events or repeated instances you can used extended reports to collapse the events and instances into a single row using the Row-Per-Record Reshaping option.
+
+**Setting up Row-Per-Record Reshaping**
+
+* For multiple events change the "Events" option from "default (row per event)" to "Columns ordered by event then field" to list each event in order (field_1.timepoint1, field_2.timepoint1, field_3.timepoint1, etc.) or "Columns ordered by field then event" to list each field sequentially (field_1.timepoint1, field_1.timepoint2, field_1.timepoint3, etc.)
+
+* For repeat instances changes the "Instances" option from "default (row per instance)" to "Column per instance"
+
 ### Additional Notes
 - **Custom Calculations:** Use calculated fields in your report if your project has them.
 - **Permissions:** Ensure you have the necessary permissions to create and view reports. If you don’t, contact your REDCap administrator.
