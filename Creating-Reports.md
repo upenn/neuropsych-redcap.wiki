@@ -49,10 +49,9 @@ For projects with multiple events or repeated instances you can used extended re
 * For repeat instances changes the "Instances" option from "default (row per instance)" to "Column per instance"
 
 ### Good Practices
-- **Naming Reports:** Use descriptive names for your reports.
+- **Naming Reports:** Use descriptive names for your reports and make sure to tag them with your username (or for multi-site projects use your site name). E.g. "GAD-7 Export (pennkey)" or "GWAS Samples (penn-chop)". This helps reduce confusion and organize reports in projects with multiple users.
+- **Editing Reports:** Do not edit other user's reports. If someone has created a report you would like to modify you can copy the report and create your own. This is important because some reports are used in automated processes and editing a report may break the process (or worse, result in data loss).
 
 ### Additional Notes
-- **Permissions:** Ensure you have the necessary permissions to create and view reports. If you don’t, contact your REDCap administrator.
-- **Dynamic Reports:** Reports update automatically when project data changes, ensuring real-time access to updated information.
-
-By following these steps, you can create tailored reports to analyze and extract insights from your REDCap project data.
+- **Permissions:** For most projects, all users have the ability to create and modify reports. There are some exceptions and in those cases please discuss with your project or site lead if you need a report.
+- **Reports Are Dynamic:** Reports update automatically when project data changes.
