@@ -18,8 +18,7 @@ To delete records in REDCap, follow these steps:
    - After deletion, check the Record Status Dashboard or the Add/Edit Records page to ensure the record is no longer visible.
 
 ### Important Notes:
-- **Permissions:** You must have appropriate user permissions to delete records. If you don't see the delete option, contact your REDCap administrator.
+- **Permissions:** You must have appropriate user permissions to delete records. Some projects will have a specific procedure for deleting records and in those cases you should ask for project or site lead for direction.
 - **Irreversible Action:** Deleting a record is permanent and cannot be undone, so proceed carefully.
 - **Audit Logs:** REDCap maintains an audit log of all actions, including record deletions.
 
-If your project has specific configurations or restrictions, consult your REDCap administrator for further guidance.
