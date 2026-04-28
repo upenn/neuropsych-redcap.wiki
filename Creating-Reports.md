@@ -48,8 +48,10 @@ For projects with multiple events or repeated instances you can used extended re
 
 * For repeat instances changes the "Instances" option from "default (row per instance)" to "Column per instance"
 
+### Good Practices
+- **Naming Reports:** Use descriptive names for your reports.
+
 ### Additional Notes
-- **Custom Calculations:** Use calculated fields in your report if your project has them.
 - **Permissions:** Ensure you have the necessary permissions to create and view reports. If you don’t, contact your REDCap administrator.
 - **Dynamic Reports:** Reports update automatically when project data changes, ensuring real-time access to updated information.
 
