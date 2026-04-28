@@ -9,7 +9,7 @@ Creating a report in REDCap involves using its **Reporting Tool** to design and 
    - Click the **"Create New Report"** button at the top of the page.
 
 3. **Define the Report Name:**
-   - Enter a descriptive name for the report in the **"Report Title"** field.
+   - Enter a descriptive name for the report in the **"Report Title"** field. For projects with multiple users or sites tag the report with your user or site name.
 
 4. **Select Fields to Include in the Report:**
    - Choose the fields (variables) you want to include in the report. 
