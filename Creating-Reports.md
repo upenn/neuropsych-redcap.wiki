@@ -42,6 +42,8 @@ Creating a report in REDCap involves using its **Reporting Tool** to design and 
 
 For projects with multiple events or repeated instances you can used extended reports to collapse the events and instances into a single row using the Row-Per-Record Reshaping option.
 
+If your project has longitudinal/multiple events or repeated instances and you do not see the "Row-Per-Record Reshaping" as the last step in the report builder you can request it be added to your project.
+
 **Setting up Row-Per-Record Reshaping**
 
 * For multiple events change the "Events" option from "default (row per event)" to "Columns ordered by event then field" to list each event in order (field_1.timepoint1, field_2.timepoint1, field_3.timepoint1, etc.) or "Columns ordered by field then event" to list each field sequentially (field_1.timepoint1, field_1.timepoint2, field_1.timepoint3, etc.)
